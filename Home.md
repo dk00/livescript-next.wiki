@@ -34,9 +34,29 @@ export { name as default, name as alias };
 export { selected, another as alias1 } from "external";
 ```
 
-- [ ] Destructing assignment and parameters
-- [ ] Splat, rest and spread
+- [x] Destructing assignment and parameters
+
+Array/object destructing is converted to new ES syntax.
+
+```ls
+[a, b: {c: [d, e: f: g]}] = h
+```
+
+```js
+let a, d, g;
+[a, {
+  b: {
+    c: [d, {
+      e: {
+        f: g
+      }
+    }]
+  }
+}] = h;
+```
+
 - [ ] External helpers
+- [ ] Rest and spread operator
 - [ ] Block scope
 - [ ] Arrow Functions
 - [ ] `async`/`await`
