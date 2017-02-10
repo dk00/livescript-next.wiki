@@ -66,6 +66,24 @@ function repack([a, [b = 2]], ...c) {
 }
 ```
 
+- [ ] `async`/`await`
+
+An async function is a function uses await.
+
+`--harmony` flag should be passed to node 7 to enable this feature.
+
+```ls
+->
+  data = await <| await fetch \https://api.github.com/gists/public .json!
+```
+
+```js
+(async function () {
+  let data;
+  return data = await (await fetch("https://api.github.com/gists/public")).json();
+});
+```
+
 - [ ] External helpers
 
 Helper functions are replaced with builtin functions.
@@ -109,4 +127,3 @@ function a(b, c) {
 
 - [ ] Block scope
 - [ ] Arrow Functions
-- [ ] `async`/`await`
